@@ -90,7 +90,7 @@ Island Creative Studio es **gratis**. Descarga los instaladores más recientes e
 
 | Sistema | Archivo | Primera vez que lo abres |
 |---|---|---|
-| macOS (Apple Silicon) | `Island-Creative-Studio-mac-arm64.zip` | Descomprime, muévelo a Aplicaciones y haz clic derecho → **Abrir** → **Abrir** |
+| macOS (Apple Silicon) | `Island-Creative-Studio-mac-arm64.zip` | Descomprime y muévelo a Aplicaciones. Si macOS lo bloquea: **Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente** |
 | Windows 10/11 (x64) | `Island Creative Studio Setup.exe` | Si aparece SmartScreen: **Más información** → **Ejecutar de todas formas** |
 
 ¿Prefieres compilarlo tú? Sigue [RECUPERACION.md](RECUPERACION.md).
