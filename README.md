@@ -11,17 +11,17 @@
 </p>
 
 <p align="center">
-  <img alt="Early access" src="https://img.shields.io/badge/early%20access-open-FFB52E?style=for-the-badge">
+  <img alt="Free download" src="https://img.shields.io/badge/download-free-FFB52E?style=for-the-badge">
   <img alt="macOS" src="https://img.shields.io/badge/macOS-Apple%20Silicon-00D9FF?style=for-the-badge">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%2F%2011-873DFF?style=for-the-badge">
-  <img alt="License" src="https://img.shields.io/badge/license-proprietary-FF6B47?style=for-the-badge">
+  <img alt="License" src="https://img.shields.io/badge/license-free%20use-FF6B47?style=for-the-badge">
 </p>
 
 <p align="center">
   <a href="#-what-it-does">What it does</a> ·
   <a href="#-how-it-works">How it works</a> ·
   <a href="#-inside-the-studio">Features</a> ·
-  <a href="#-early-access">Early access</a> ·
+  <a href="#-download">Download</a> ·
   <a href="#-requirements">Requirements</a> ·
   <a href="#-license">License</a> ·
   <a href="README.es.md">🇪🇸 Español</a>
@@ -84,10 +84,16 @@ Connect your channel, then upload now or schedule the release, with title, descr
 </tr>
 </table>
 
-## 🌴 Early access
+## ⬇️ Download
 
-Island Creative Studio is in **early access** for macOS and Windows. Modules are rolled out to early-access users as each one passes testing.
-**Want in?** Write to **hola@islandcrew.es**.
+Island Creative Studio is **free**. Get the latest installers from the **[Releases page](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/latest)**:
+
+| System | File | First launch |
+|---|---|---|
+| macOS (Apple Silicon) | `Island-Creative-Studio-mac-arm64.zip` | Unzip, move to Applications, then right-click → **Open** → **Open** |
+| Windows 10/11 (x64) | `Island Creative Studio Setup.exe` | If SmartScreen appears: **More info** → **Run anyway** |
+
+Prefer to build it yourself? See [RECUPERACION.md](RECUPERACION.md).
 
 ## 🧰 Requirements
 
@@ -109,7 +115,7 @@ Questions, early access or partnerships: **hola@islandcrew.es**
 
 ## ⚖️ License
 
-Proprietary software. © 2026 Maximiliano Olmos Sánchez para Island Crew Marketing. All rights reserved. See [LICENSE](LICENSE).
+Free to download and use, for personal and commercial projects. © 2026 Maximiliano Olmos Sánchez para Island Crew Marketing. See [LICENSE](LICENSE).
 
 <sub>Adobe and After Effects are either registered trademarks or trademarks of Adobe in the United States and/or other countries. Island Creative Studio is an independent product and is not affiliated with, sponsored or endorsed by Adobe. macOS and Windows are trademarks of their respective owners.</sub>
 
