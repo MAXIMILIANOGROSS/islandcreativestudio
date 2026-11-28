@@ -11,16 +11,17 @@
 </p>
 
 <p align="center">
-  <img alt="Status" src="https://img.shields.io/badge/status-in%20development-FFB52E?style=for-the-badge">
-  <img alt="macOS" src="https://img.shields.io/badge/macOS-Apple%20Silicon%20·%20beta-00D9FF?style=for-the-badge">
-  <img alt="Windows" src="https://img.shields.io/badge/Windows-planned-873DFF?style=for-the-badge">
+  <img alt="Early access" src="https://img.shields.io/badge/early%20access-open-FFB52E?style=for-the-badge">
+  <img alt="macOS" src="https://img.shields.io/badge/macOS-Apple%20Silicon-00D9FF?style=for-the-badge">
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%2F%2011-873DFF?style=for-the-badge">
   <img alt="License" src="https://img.shields.io/badge/license-proprietary-FF6B47?style=for-the-badge">
 </p>
 
 <p align="center">
   <a href="#-what-it-does">What it does</a> ·
   <a href="#-how-it-works">How it works</a> ·
-  <a href="#-status">Status</a> ·
+  <a href="#-inside-the-studio">Features</a> ·
+  <a href="#-early-access">Early access</a> ·
   <a href="#-requirements">Requirements</a> ·
   <a href="#-license">License</a> ·
   <a href="README.es.md">🇪🇸 Español</a>
@@ -43,37 +44,60 @@ flowchart LR
     C --> D[🎞️ Automated Reel<br>assembly]
     D --> E[🚀 Render]
     E --> F[📱 Finished MP4<br>1080×1920]
+    F --> G[📤 YouTube<br>now or scheduled]
 ```
 
 1. **Connect After Effects** — the app finds your installation, sets up its panel and runs a real test.
 2. **Create a project** and add your media (drag & drop or file picker). Your originals are copied, never modified.
 3. **Fill in the essentials** — business name, hook text, call to action, duration.
 4. **Generate the Reel** — the app assembles, animates and renders it in After Effects.
+5. **Publish** — upload it to YouTube right away or schedule it.
 
-## 🗺️ Status
+## ✨ Inside the studio
 
-Honest status of each part. Nothing is listed as done until it has been tested end to end.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Area | Status |
-|---|---|
-| One-click After Effects connection (macOS) | ✅ Working |
-| Projects & media import (drag & drop, file picker) | ✅ Working |
-| Automated vertical Reel assembly + render | 🟡 In testing |
-| Visual FX Studio — color grading, glow, grain, vignette, transitions | 🔵 In development |
-| Text Studio — cinematic typography, safe zones, continuity guard | 🔵 In development |
-| AI assistant (local or your own provider, optional) | 🔵 Planned |
-| Windows version | 🔵 Planned |
-| Installers (.dmg / .exe) | 🔵 Planned |
+### 🎞️ Automated Reels
+Drop your media and get a finished vertical edit: hook, rhythm, hero shot and branded ending, built shot by shot in After Effects.
+
+### 🔌 One-click After Effects connection
+The app finds your installation, sets up its panel and runs a real connection test. No scripts, no settings to hunt for.
+
+### 🎨 Visual FX & color grading
+Production looks, glow, film grain, vignette, motion blur and transitions, switched on and dialled in from the app.
+
+</td>
+<td width="50%" valign="top">
+
+### 🔠 Motion typography
+Cinematic titles that stay centred, inside the safe zones and on screen long enough to read.
+
+### 📤 Publish to YouTube
+Connect your channel, then upload now or schedule the release, with title, description and thumbnail.
+
+### 🚀 Render & export
+1080×1920 MP4 for Reels, TikTok and Shorts, organised per client and project.
+
+</td>
+</tr>
+</table>
+
+## 🌴 Early access
+
+Island Creative Studio is in **early access** for macOS and Windows. Modules are rolled out to early-access users as each one passes testing.
+**Want in?** Write to **hola@islandcrew.es**.
 
 ## 🧰 Requirements
 
 - **Adobe After Effects** (2022 or later), installed and licensed separately by you.
-- macOS on Apple Silicon (beta). Windows 10/11 support is planned.
-- No AI subscription required. AI features will be optional.
+- macOS (Apple Silicon) or Windows 10/11.
+- No AI subscription required. AI is optional: use none, a free local model or your own provider.
 
 ## 🔒 Privacy
 
-Local-first. Your media and projects stay on your computer. The app has no telemetry and no analytics.
+Local-first. Your media and projects stay on your computer. The app has no telemetry and no analytics. Videos only leave your computer when you publish them to your own YouTube channel.
 
 ## 📬 Contact
 

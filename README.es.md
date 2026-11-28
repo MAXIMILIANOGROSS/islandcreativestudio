@@ -11,16 +11,17 @@
 </p>
 
 <p align="center">
-  <img alt="Estado" src="https://img.shields.io/badge/estado-en%20desarrollo-FFB52E?style=for-the-badge">
-  <img alt="macOS" src="https://img.shields.io/badge/macOS-Apple%20Silicon%20·%20beta-00D9FF?style=for-the-badge">
-  <img alt="Windows" src="https://img.shields.io/badge/Windows-previsto-873DFF?style=for-the-badge">
+  <img alt="Acceso anticipado" src="https://img.shields.io/badge/acceso%20anticipado-abierto-FFB52E?style=for-the-badge">
+  <img alt="macOS" src="https://img.shields.io/badge/macOS-Apple%20Silicon-00D9FF?style=for-the-badge">
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%2F%2011-873DFF?style=for-the-badge">
   <img alt="Licencia" src="https://img.shields.io/badge/licencia-propietaria-FF6B47?style=for-the-badge">
 </p>
 
 <p align="center">
   <a href="#-qué-hace">Qué hace</a> ·
   <a href="#-cómo-funciona">Cómo funciona</a> ·
-  <a href="#-estado">Estado</a> ·
+  <a href="#-dentro-del-estudio">Funciones</a> ·
+  <a href="#-acceso-anticipado">Acceso anticipado</a> ·
   <a href="#-requisitos">Requisitos</a> ·
   <a href="#-licencia">Licencia</a> ·
   <a href="README.md">🇬🇧 English</a>
@@ -43,37 +44,60 @@ flowchart LR
     C --> D[🎞️ Montaje automático<br>del Reel]
     D --> E[🚀 Render]
     E --> F[📱 MP4 terminado<br>1080×1920]
+    F --> G[📤 YouTube<br>al momento o programado]
 ```
 
 1. **Conecta After Effects**: la app encuentra tu instalación, prepara su panel y hace una prueba real.
 2. **Crea un proyecto** y añade tus archivos (arrastrando o con el selector). Tus originales se copian y nunca se modifican.
 3. **Rellena lo básico**: nombre del negocio, texto de gancho, llamada a la acción y duración.
 4. **Genera el Reel**: la app lo monta, lo anima y lo renderiza en After Effects.
+5. **Publica**: súbelo a YouTube al momento o prográmalo.
 
-## 🗺️ Estado
+## ✨ Dentro del estudio
 
-Estado real de cada parte. Nada aparece como terminado hasta que se ha probado de principio a fin.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Área | Estado |
-|---|---|
-| Conexión con After Effects en un clic (macOS) | ✅ Funciona |
-| Proyectos e importación de medios (arrastrar, selector) | ✅ Funciona |
-| Montaje automático del Reel vertical + render | 🟡 En pruebas |
-| Visual FX Studio: color, glow, grano, viñeta, transiciones | 🔵 En desarrollo |
-| Text Studio: tipografía cinematográfica, zonas seguras, continuidad | 🔵 En desarrollo |
-| Asistente de IA (local o tu propio proveedor, opcional) | 🔵 Previsto |
-| Versión para Windows | 🔵 Prevista |
-| Instaladores (.dmg / .exe) | 🔵 Previstos |
+### 🎞️ Reels automáticos
+Añade tus archivos y recibe un montaje vertical terminado: gancho, ritmo, plano principal y cierre con tu marca, construido plano a plano en After Effects.
+
+### 🔌 Conexión con After Effects en un clic
+La app encuentra tu instalación, prepara su panel y hace una prueba de conexión real. Sin scripts ni ajustes que buscar.
+
+### 🎨 Efectos y corrección de color
+Looks de producción, glow, grano de película, viñeta, desenfoque de movimiento y transiciones, activados y ajustados desde la app.
+
+</td>
+<td width="50%" valign="top">
+
+### 🔠 Tipografía en movimiento
+Títulos cinematográficos que se quedan centrados, dentro de las zonas seguras y en pantalla el tiempo justo para leerlos.
+
+### 📤 Publicación en YouTube
+Conecta tu canal y sube el vídeo al momento o prográmalo, con título, descripción y miniatura.
+
+### 🚀 Render y exportación
+MP4 a 1080×1920 para Reels, TikTok y Shorts, ordenado por cliente y proyecto.
+
+</td>
+</tr>
+</table>
+
+## 🌴 Acceso anticipado
+
+Island Creative Studio está en **acceso anticipado** para macOS y Windows. Los módulos llegan a los usuarios de acceso anticipado a medida que superan las pruebas.
+**¿Quieres entrar?** Escribe a **hola@islandcrew.es**.
 
 ## 🧰 Requisitos
 
 - **Adobe After Effects** (2022 o posterior), instalado y con licencia por tu cuenta.
-- macOS con Apple Silicon (beta). Windows 10/11 previsto.
-- No necesitas suscripción de IA. Las funciones de IA serán opcionales.
+- macOS (Apple Silicon) o Windows 10/11.
+- No necesitas suscripción de IA. La IA es opcional: sin IA, con un modelo local gratuito o con tu propio proveedor.
 
 ## 🔒 Privacidad
 
-Todo en local. Tus archivos y proyectos se quedan en tu ordenador. La app no tiene telemetría ni analítica.
+Todo en local. Tus archivos y proyectos se quedan en tu ordenador. La app no tiene telemetría ni analítica. Los vídeos solo salen de tu ordenador cuando los publicas en tu propio canal de YouTube.
 
 ## 📬 Contacto
 
