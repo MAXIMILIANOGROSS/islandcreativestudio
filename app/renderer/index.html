@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Island Creative Studio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>ISLAND CREATIVE STUDIO</h1>
+    <span id="ae-badge" class="badge badge-off">After Effects: desconectado</span>
+  </header>
+
+  <main>
+    <section id="section-connect" class="card">
+      <h2>1. Conectar After Effects</h2>
+      <p class="hint">Un clic: detecta tu instalación, instala el panel, activa los permisos necesarios y hace una prueba real.</p>
+      <button id="btn-connect" class="btn btn-primary">Conectar After Effects</button>
+      <pre id="connect-log" class="log"></pre>
+    </section>
+
+    <section id="section-project" class="card disabled">
+      <h2>2. Crear proyecto</h2>
+      <div class="row">
+        <label>Nombre del proyecto
+          <input id="input-project-name" type="text" value="mi_primer_reel" />
+        </label>
+      </div>
+      <div class="row">
+        <label>Carpeta donde se guardará
+          <input id="input-base-dir" type="text" readonly />
+        </label>
+        <button id="btn-choose-dir" class="btn btn-secondary">Elegir carpeta…</button>
+      </div>
+      <p id="base-dir-warning" class="error-msg"></p>
+      <button id="btn-create-project" class="btn btn-primary">Crear proyecto</button>
+      <p id="project-status" class="hint"></p>
+    </section>
+
+    <section id="section-media" class="card">
+      <h2>3. Añade tus medios</h2>
+      <p class="hint">Se copian verificados a la carpeta del proyecto. Nunca se tocan ni se borran tus archivos originales. Si no has creado un proyecto todavía, se crea solo al añadir el primer archivo.</p>
+
+      <div class="dropzones">
+        <div id="drop-media" class="dropzone dropzone-main">
+          <strong>Arrastra fotos y vídeos aquí</strong>
+          <span class="hint">jpg, jpeg, png, heic, webp, mp4, mov, m4v</span>
+          <div class="dropzone-actions">
+            <button id="btn-pick-media" class="btn btn-secondary">Elegir archivos…</button>
+            <button id="btn-pick-media-folder" class="btn btn-secondary">Elegir carpeta…</button>
+          </div>
+          <div id="media-count" class="hint media-count"></div>
+          <div id="media-error" class="error-msg"></div>
+          <ul id="list-media" class="media-list"></ul>
+        </div>
+        <div id="drop-logo" class="dropzone">
+          <strong>Logo</strong>
+          <span class="hint">png, jpg (opcional — SVG no es compatible con la importación de After Effects)</span>
+          <button id="btn-pick-logo" class="btn btn-secondary">Elegir archivo…</button>
+          <div id="logo-error" class="error-msg"></div>
+          <div id="logo-preview" class="single-preview"></div>
+        </div>
+        <div id="drop-music" class="dropzone">
+          <strong>Música</strong>
+          <span class="hint">mp3, wav, m4a, aac (opcional)</span>
+          <button id="btn-pick-music" class="btn btn-secondary">Elegir archivo…</button>
+          <div id="music-error" class="error-msg"></div>
+          <div id="music-preview" class="single-preview"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="section-form" class="card">
+      <h2>4. Datos del reel</h2>
+      <div class="ai-fill-row">
+        <button id="btn-ai-fill-all" class="btn btn-ai">✨ Rellenar todo con IA</button>
+        <span id="ai-fill-all-hint" class="hint ai-hint"></span>
+      </div>
+      <div class="row">
+        <label>Duración (segundos)
+          <input id="input-duration" type="number" min="6" max="60" value="15" />
+        </label>
+        <label>Nombre del negocio
+          <span class="field-with-ai"><input id="input-business" type="text" placeholder="Ej. Mi Restaurante" /><button class="btn-ai-field" data-field="business" title="Rellenar con IA">✨</button></span>
+        </label>
+      </div>
+      <div class="row">
+        <label>Texto de gancho
+          <span class="field-with-ai"><input id="input-hook" type="text" placeholder="Ej. Hecho al momento" /><button class="btn-ai-field" data-field="hook" title="Rellenar con IA">✨</button></span>
+        </label>
+        <label>Llamada a la acción (CTA)
+          <span class="field-with-ai"><input id="input-cta" type="text" placeholder="Ej. Ven a probarlo" /><button class="btn-ai-field" data-field="cta" title="Rellenar con IA">✨</button></span>
+        </label>
+      </div>
+      <div id="ai-field-hint" class="hint ai-hint"></div>
+
+      <div class="text-studio-block">
+        <h3>TEXT STUDIO — estilo de texto</h3>
+        <div class="row">
+          <label>Estilo
+            <select id="input-text-style"></select>
+          </label>
+        </div>
+        <div class="dropzone-actions text-studio-actions">
+          <button id="btn-text-center" class="btn btn-secondary">Centrar texto</button>
+          <button id="btn-text-lock" class="btn btn-secondary">Bloquear texto</button>
+          <button id="btn-text-autolayout" class="btn btn-secondary">Diseño automático</button>
+        </div>
+        <div id="text-studio-msg" class="hint"></div>
+      </div>
+
+      <button id="btn-generate" class="btn btn-primary btn-big">Generar reel</button>
+      <pre id="generate-log" class="log"></pre>
+
+      <div id="text-qa" class="text-qa"></div>
+    </section>
+
+    <section id="section-preview" class="card disabled">
+      <h2>5. Vista previa</h2>
+      <video id="preview-video" controls></video>
+      <div id="preview-info" class="hint"></div>
+      <button id="btn-reveal" class="btn btn-secondary">Mostrar en Finder</button>
+    </section>
+  </main>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

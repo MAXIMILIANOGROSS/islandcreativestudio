@@ -99,6 +99,10 @@ Island Creative Studio is in **early access** for macOS and Windows. Modules are
 
 Local-first. Your media and projects stay on your computer. The app has no telemetry and no analytics. Videos only leave your computer when you publish them to your own YouTube channel.
 
+## 🧑‍💻 Source code
+
+The full source of the app lives in [`app/`](app/). To rebuild it from scratch on a new Mac or PC, follow [RECUPERACION.md](RECUPERACION.md) (Spanish).
+
 ## 📬 Contact
 
 Questions, early access or partnerships: **hola@islandcrew.es**
@@ -108,5 +112,7 @@ Questions, early access or partnerships: **hola@islandcrew.es**
 Proprietary software. © 2026 Maximiliano Olmos Sánchez para Island Crew Marketing. All rights reserved. See [LICENSE](LICENSE).
 
 <sub>Adobe and After Effects are either registered trademarks or trademarks of Adobe in the United States and/or other countries. Island Creative Studio is an independent product and is not affiliated with, sponsored or endorsed by Adobe. macOS and Windows are trademarks of their respective owners.</sub>
+
+<p align="center"><img src="assets/branding/island-creative-studio-logo.png" alt="Island Creative Studio logo" width="220"></p>
 
 <p align="center"><b>Made in the Canary Islands 🌴</b></p>
