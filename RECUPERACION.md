@@ -16,6 +16,10 @@ Cómo reconstruir el software desde este repositorio en un Mac o un PC con Windo
 
 No están en el repositorio (se regeneran): `node_modules/`, `app/vendor/` (motor ae-motion, se descarga con el script), `app/release/` (instaladores). Los vídeos y fotos de los clientes no van aquí: guárdalos en el disco externo y en una segunda copia.
 
+## Copia completa cifrada
+
+En `backup/` está la copia completa del proyecto (documentos internos y motor incluidos), cifrada. Para abrirla, sigue `backup/LEEME.md` (necesitas la contraseña del propietario). Si la usas, ya tienes el motor y puedes saltarte el paso 3.
+
 ## 1. Instalar lo necesario
 
 - **Git**: macOS lo trae con las herramientas de Xcode (`xcode-select --install`); en Windows, desde git-scm.com.
