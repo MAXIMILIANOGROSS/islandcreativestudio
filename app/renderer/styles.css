@@ -94,14 +94,17 @@ label {
   min-width: 180px;
 }
 
-input[type="text"], input[type="number"] {
+input[type="text"], input[type="number"], textarea {
   background: #0d1526;
   border: 1px solid var(--panel-border);
   border-radius: 8px;
   padding: 8px 10px;
   color: var(--text);
   font-size: 13.5px;
+  font-family: inherit;
 }
+
+textarea { resize: vertical; }
 
 .btn {
   border: none;

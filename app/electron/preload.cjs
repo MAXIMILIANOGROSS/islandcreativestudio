@@ -44,6 +44,23 @@ contextBridge.exposeInMainWorld("islandAPI", {
     pickFolder: () => ipcRenderer.invoke("media:pickFolder"),
   },
 
+  youtube: {
+    status: () => ipcRenderer.invoke("youtube:status"),
+    categories: () => ipcRenderer.invoke("youtube:categories"),
+    chooseClientFile: () => ipcRenderer.invoke("youtube:chooseClientFile"),
+    connect: (onProgressCb) => {
+      const off = onProgress("youtube:connect:progress", onProgressCb ?? (() => {}));
+      return ipcRenderer.invoke("youtube:connect").finally(off);
+    },
+    disconnect: () => ipcRenderer.invoke("youtube:disconnect"),
+    chooseThumbnail: () => ipcRenderer.invoke("youtube:chooseThumbnail"),
+    upload: (payload, onProgressCb) => {
+      const off = onProgress("youtube:upload:progress", onProgressCb ?? (() => {}));
+      return ipcRenderer.invoke("youtube:upload", payload).finally(off);
+    },
+    uploadsToday: () => ipcRenderer.invoke("youtube:uploadsToday"),
+  },
+
   textStudio: {
     styles: () => ipcRenderer.invoke("text:styles"),
     center: () => ipcRenderer.invoke("text:center"),

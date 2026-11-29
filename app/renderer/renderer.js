@@ -376,9 +376,139 @@ $("btn-generate").addEventListener("click", async () => {
       : "Generado, sin verificación ffprobe (instala ffmpeg para activarla).";
     $("preview-info").textContent = info;
     $("btn-reveal").onclick = () => window.islandAPI.shellUtil.revealInFinder(result.outputPath);
+    state.lastOutputPath = result.outputPath;
+    $("section-publish").classList.remove("disabled");
+    $("yt-title").value = $("input-business").value.trim() || "";
+    $("yt-description").value = $("input-cta").value.trim() || "";
   } catch (e) {
     appendLog(log, `Error inesperado: ${e.message}`);
   } finally {
     btn.disabled = false;
   }
 });
+
+// ---- 6. Publicar en YouTube (Y1) ----
+
+state.ytThumbnail = null;
+state.ytKidsChoice = null;
+
+async function refreshYoutubeStatus() {
+  const s = await window.islandAPI.youtube.status();
+  const badge = $("yt-badge");
+  if (s.connected) {
+    badge.textContent = `YouTube: conectado (${s.channel?.title ?? ""})`;
+    badge.className = "badge badge-on";
+    $("btn-yt-disconnect").style.display = "";
+  } else {
+    badge.textContent = "YouTube: desconectado";
+    badge.className = "badge badge-off";
+    $("btn-yt-disconnect").style.display = "none";
+  }
+  const n = await window.islandAPI.youtube.uploadsToday();
+  $("yt-quota").textContent = `Subidas hechas hoy desde esta app: ${n} (estimación local, no el contador oficial de Google)`;
+}
+
+window.islandAPI.youtube.categories().then((cats) => {
+  const sel = $("yt-category");
+  for (const c of cats) {
+    const opt = document.createElement("option");
+    opt.value = c.id;
+    opt.textContent = c.label;
+    sel.appendChild(opt);
+  }
+});
+refreshYoutubeStatus();
+
+$("btn-yt-client").addEventListener("click", async () => {
+  const log = $("yt-connect-log");
+  const r = await window.islandAPI.youtube.chooseClientFile();
+  if (r.ok) appendLog(log, "Cliente OAuth guardado (cifrado) correctamente.");
+  else if (r.message) appendLog(log, `FALLO: ${r.message}`);
+});
+
+$("btn-yt-connect").addEventListener("click", async () => {
+  const log = $("yt-connect-log");
+  log.textContent = "";
+  const r = await window.islandAPI.youtube.connect((msg) => appendLog(log, msg));
+  if (!r.ok) {
+    appendLog(log, `FALLO: ${r.message}`);
+    return;
+  }
+  appendLog(log, `Conectado al canal "${r.channel.title}".`);
+  await refreshYoutubeStatus();
+});
+
+$("btn-yt-disconnect").addEventListener("click", async () => {
+  await window.islandAPI.youtube.disconnect();
+  await refreshYoutubeStatus();
+});
+
+function setKidsChoice(value) {
+  state.ytKidsChoice = value;
+  $("yt-kids-yes").classList.toggle("btn-primary", value === true);
+  $("yt-kids-no").classList.toggle("btn-primary", value === false);
+}
+$("yt-kids-yes").addEventListener("click", () => setKidsChoice(true));
+$("yt-kids-no").addEventListener("click", () => setKidsChoice(false));
+
+$("btn-yt-thumbnail").addEventListener("click", async () => {
+  const p = await window.islandAPI.youtube.chooseThumbnail();
+  if (p) {
+    state.ytThumbnail = p;
+    window.islandAPI.shellUtil.basename(p).then((n) => { $("yt-thumbnail-name").textContent = n; });
+  }
+});
+
+async function doYoutubeUpload(force) {
+  const log = $("yt-upload-log");
+  const resultEl = $("yt-result");
+  log.textContent = "";
+  resultEl.textContent = "";
+  if (!state.lastOutputPath) {
+    appendLog(log, "Genera un reel primero: este botón sube el último vídeo generado.");
+    return;
+  }
+  if (state.ytKidsChoice === null) {
+    appendLog(log, 'Declara si el contenido es "para niños" (sí/no) antes de subir.');
+    return;
+  }
+  const btn = $("btn-yt-upload");
+  btn.disabled = true;
+  try {
+    const payload = {
+      filePath: state.lastOutputPath,
+      title: $("yt-title").value.trim(),
+      description: $("yt-description").value.trim(),
+      tags: $("yt-tags").value.split(",").map((t) => t.trim()).filter(Boolean),
+      language: $("yt-language").value.trim() || undefined,
+      categoryId: $("yt-category").value || undefined,
+      privacy: $("yt-privacy").value,
+      madeForKids: state.ytKidsChoice,
+      thumbnailPath: state.ytThumbnail || undefined,
+      force: Boolean(force),
+    };
+    const r = await window.islandAPI.youtube.upload(payload, (msg) => appendLog(log, msg));
+    if (!r.ok) {
+      appendLog(log, `FALLO: ${r.message}`);
+      return;
+    }
+    if (r.duplicate) {
+      resultEl.textContent = `Este archivo ya se subió antes: ${r.url}. `;
+      const retryBtn = document.createElement("button");
+      retryBtn.className = "btn btn-secondary";
+      retryBtn.textContent = "Subir de todas formas";
+      retryBtn.addEventListener("click", () => doYoutubeUpload(true));
+      resultEl.appendChild(retryBtn);
+      return;
+    }
+    appendLog(log, `Subido: ${r.url}${r.thumbnailSet ? " (con miniatura)" : r.thumbnailError ? ` (miniatura: ${r.thumbnailError})` : ""}`);
+    resultEl.textContent = `Vídeo: ${r.url} · Studio: ${r.studioUrl}`;
+    await refreshYoutubeStatus();
+  } catch (e) {
+    appendLog(log, `Error inesperado: ${e.message}`);
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+$("btn-yt-upload").addEventListener("click", () => doYoutubeUpload(false));

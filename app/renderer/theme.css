@@ -1,0 +1,114 @@
+/* ===== Island Creative Studio — identidad visual (fondo, cabecera, idioma) ===== */
+:root {
+  --ics-midnight: #07132D;
+  --ics-cyan: #00D9FF;
+  --ics-violet: #873DFF;
+  --ics-sunset: #FFB52E;
+  --ics-coral: #FF6B47;
+}
+
+body {
+  background: var(--ics-midnight);
+  position: relative;
+  min-height: 100vh;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url("assets/banner.jpg") center top / cover no-repeat;
+  filter: blur(3px) saturate(1.15);
+  transform: scale(1.04);
+  z-index: -2;
+}
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at top, rgba(7, 19, 45, 0.55), rgba(7, 19, 45, 0.92) 60%),
+    linear-gradient(180deg, rgba(7, 19, 45, 0.6), rgba(7, 19, 45, 0.95));
+  z-index: -1;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  gap: 16px;
+  background: rgba(7, 19, 45, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(0, 217, 255, 0.25);
+}
+.topbar h1 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-right: auto;
+}
+.topbar h1::before {
+  content: "";
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: url("assets/logo.png") center / cover no-repeat;
+  box-shadow: 0 0 12px rgba(0, 217, 255, 0.45);
+}
+
+.hero-banner {
+  max-width: 880px;
+  margin: 22px auto 0;
+  padding: 0 24px;
+}
+.hero-banner img {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  object-position: center 38%;
+  border-radius: 14px;
+  border: 1px solid rgba(0, 217, 255, 0.35);
+  box-shadow: 0 10px 40px rgba(135, 61, 255, 0.25), 0 0 0 1px rgba(255, 181, 46, 0.08) inset;
+}
+
+.card {
+  background: rgba(18, 29, 51, 0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 217, 255, 0.18);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+}
+.card h2 {
+  background: linear-gradient(90deg, var(--ics-cyan), var(--ics-violet) 55%, var(--ics-sunset));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-size: 17px;
+}
+
+.lang-switch {
+  display: inline-flex;
+  border: 1px solid rgba(0, 217, 255, 0.4);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.lang-switch button {
+  background: transparent;
+  color: #8ea0c2;
+  border: 0;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+.lang-switch button.active {
+  background: linear-gradient(90deg, var(--ics-cyan), var(--ics-violet));
+  color: #fff;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-banner img { transition: transform 0.6s ease; }
+  .hero-banner img:hover { transform: scale(1.01); }
+}

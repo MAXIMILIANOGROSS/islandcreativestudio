@@ -4,12 +4,15 @@
   <meta charset="utf-8" />
   <title>Island Creative Studio</title>
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="theme.css" />
 </head>
 <body>
   <header class="topbar">
     <h1>ISLAND CREATIVE STUDIO</h1>
     <span id="ae-badge" class="badge badge-off">After Effects: desconectado</span>
   </header>
+
+  <div class="hero-banner"><img src="assets/banner.jpg" alt="Island Creative Studio" /></div>
 
   <main>
     <section id="section-connect" class="card">
@@ -121,8 +124,72 @@
       <div id="preview-info" class="hint"></div>
       <button id="btn-reveal" class="btn btn-secondary">Mostrar en Finder</button>
     </section>
+
+    <section id="section-publish" class="card disabled">
+      <h2>6. Publicar</h2>
+
+      <div class="row">
+        <span id="yt-badge" class="badge badge-off">YouTube: desconectado</span>
+        <span id="yt-quota" class="hint"></span>
+      </div>
+
+      <div id="yt-setup-row" class="dropzone-actions">
+        <button id="btn-yt-client" class="btn btn-secondary">Configurar cliente OAuth…</button>
+        <button id="btn-yt-connect" class="btn btn-primary">Conectar YouTube</button>
+        <button id="btn-yt-disconnect" class="btn btn-secondary" style="display:none">Desconectar</button>
+      </div>
+      <pre id="yt-connect-log" class="log"></pre>
+
+      <div id="yt-upload-form" class="text-studio-block">
+        <div class="row">
+          <label>Título
+            <input id="yt-title" type="text" maxlength="100" />
+          </label>
+        </div>
+        <div class="row">
+          <label>Descripción
+            <textarea id="yt-description" rows="4" maxlength="4900"></textarea>
+          </label>
+        </div>
+        <div class="row">
+          <label>Etiquetas (separadas por comas)
+            <input id="yt-tags" type="text" placeholder="restaurante, reel, canarias" />
+          </label>
+          <label>Idioma
+            <input id="yt-language" type="text" value="es-ES" />
+          </label>
+        </div>
+        <div class="row">
+          <label>Categoría
+            <select id="yt-category"></select>
+          </label>
+          <label>Privacidad
+            <select id="yt-privacy">
+              <option value="private">Privado</option>
+              <option value="unlisted">Oculto (no listado)</option>
+              <option value="public">Público</option>
+            </select>
+          </label>
+        </div>
+        <div class="row">
+          <span class="hint">Contenido para niños (obligatorio) *</span>
+        </div>
+        <div class="dropzone-actions" style="justify-content:flex-start">
+          <button id="yt-kids-yes" class="btn btn-secondary" data-active="false">Sí</button>
+          <button id="yt-kids-no" class="btn btn-secondary" data-active="false">No</button>
+        </div>
+        <div class="row">
+          <button id="btn-yt-thumbnail" class="btn btn-secondary">Elegir miniatura…</button>
+          <span id="yt-thumbnail-name" class="hint"></span>
+        </div>
+        <button id="btn-yt-upload" class="btn btn-primary btn-big">Subir ahora</button>
+        <pre id="yt-upload-log" class="log"></pre>
+        <div id="yt-result" class="hint"></div>
+      </div>
+    </section>
   </main>
 
   <script src="renderer.js"></script>
+  <script src="i18n.js"></script>
 </body>
 </html>

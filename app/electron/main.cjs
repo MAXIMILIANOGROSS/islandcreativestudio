@@ -15,6 +15,7 @@ const { buildReel } = require("./build-reel.cjs");
 const { renderReel } = require("./render-reel.cjs");
 const { qaAllTextLayers } = require("./text-qa.cjs");
 const { STYLE_IDS, TEXT_STYLES, CENTER_ANCHOR_EXPR, layoutStack, withinSafeZone } = require("./text-engine.cjs");
+const youtube = require("./youtube.cjs");
 
 // Último reel generado: compId + textLayers + zona segura, para que los 3 botones globales de
 // TEXT STUDIO ("Centrar texto", "Bloquear texto", "Diseño automático") puedan operar en vivo sobre
@@ -336,6 +337,60 @@ ipcMain.handle("text:autoLayout", async () => {
 });
 
 ipcMain.handle("text:styles", () => STYLE_IDS.map((id) => ({ id, label: TEXT_STYLES[id].label })));
+
+// ---- IPC: Publicar en YouTube (Y1, SPEC/YOUTUBE.md) ----
+
+ipcMain.handle("youtube:status", () => youtube.status());
+ipcMain.handle("youtube:categories", () => youtube.CATEGORIES);
+
+ipcMain.handle("youtube:chooseClientFile", async () => {
+  const result = await dialog.showOpenDialog(mainWindow, {
+    title: "Elige el archivo de cliente OAuth de Google (JSON, tipo «Aplicación de escritorio»)",
+    properties: ["openFile"],
+    filters: [{ name: "JSON", extensions: ["json"] }],
+  });
+  if (result.canceled || result.filePaths.length === 0) return { ok: false };
+  try {
+    youtube.saveClientSecret(result.filePaths[0]);
+    return { ok: true };
+  } catch (e) {
+    return { ok: false, message: e.message };
+  }
+});
+
+ipcMain.handle("youtube:connect", async (event) => {
+  const send = (msg) => event.sender.send("youtube:connect:progress", msg);
+  try {
+    const channel = await youtube.connect(send);
+    return { ok: true, channel };
+  } catch (e) {
+    return { ok: false, message: e.message };
+  }
+});
+
+ipcMain.handle("youtube:disconnect", () => youtube.disconnect());
+
+ipcMain.handle("youtube:chooseThumbnail", async () => {
+  const result = await dialog.showOpenDialog(mainWindow, {
+    title: "Elige una miniatura (JPG o PNG, máx. 2 MB)",
+    properties: ["openFile"],
+    filters: [{ name: "Imagen", extensions: ["jpg", "jpeg", "png"] }],
+  });
+  if (result.canceled || result.filePaths.length === 0) return null;
+  return result.filePaths[0];
+});
+
+ipcMain.handle("youtube:upload", async (event, payload) => {
+  const send = (msg) => event.sender.send("youtube:upload:progress", msg);
+  try {
+    const result = await youtube.uploadVideo(payload, send);
+    return result;
+  } catch (e) {
+    return { ok: false, message: e.message };
+  }
+});
+
+ipcMain.handle("youtube:uploadsToday", () => youtube.uploadsToday());
 
 // ---- IPC: Finder / archivos ----
 

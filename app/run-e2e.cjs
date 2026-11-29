@@ -7,7 +7,7 @@ const { buildReel } = require(path.join(APP, "electron/build-reel.cjs"));
 const { renderReel } = require(path.join(APP, "electron/render-reel.cjs"));
 
 async function main() {
-  const root = path.join(APP, ".test-projects", "restaurant_test");
+  const root = path.join(APP, ".test-projects", "restaurante_referencia_test");
   const videoDir = path.join(root, "ASSETS", "VIDEO");
   const imgDir = path.join(root, "ASSETS", "IMAGES");
   const logoDir = path.join(root, "ASSETS", "LOGOS");
@@ -52,7 +52,7 @@ async function main() {
   console.log("Comp creada:", compId);
 
   console.log("Guardando proyecto de prueba como .aep...");
-  await engine.call("save_project", { path: path.join(root, "PROJECT", "AFTER_EFFECTS", "restaurant_test.aep"), overwrite: true });
+  await engine.call("save_project", { path: path.join(root, "PROJECT", "AFTER_EFFECTS", "restaurante_referencia_test.aep"), overwrite: true });
 
   const outputDir = path.join(root, "OUTPUT", "FINAL");
   const result = await renderReel(engine, {
