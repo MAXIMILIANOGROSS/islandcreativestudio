@@ -86,12 +86,12 @@ Connect your channel, then upload now or schedule the release, with title, descr
 
 ## ⬇️ Download
 
-Island Creative Studio is **free**. Get the latest installers from the **[Releases page](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/latest)**:
+Island Creative Studio is **free**. Get the latest installers from the **[Releases page](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases)**:
 
 | System | File | First launch |
 |---|---|---|
 | macOS (Apple Silicon) | `Island-Creative-Studio-mac-arm64.zip` | Unzip and move to Applications. If macOS blocks it: **System Settings → Privacy & Security → Open Anyway** |
-| Windows 10/11 (x64) | `Island Creative Studio Setup.exe` | If SmartScreen appears: **More info** → **Run anyway** |
+| Windows 10/11 (x64) | `Island.Creative.Studio.Setup.0.1.0.exe` | If SmartScreen appears: **More info** → **Run anyway** |
 
 Prefer to build it yourself? See [RECUPERACION.md](RECUPERACION.md).
 

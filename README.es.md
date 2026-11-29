@@ -86,12 +86,12 @@ MP4 a 1080×1920 para Reels, TikTok y Shorts, ordenado por cliente y proyecto.
 
 ## ⬇️ Descarga
 
-Island Creative Studio es **gratis**. Descarga los instaladores más recientes en la **[página de Releases](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/latest)**:
+Island Creative Studio es **gratis**. Descarga los instaladores más recientes en la **[página de Releases](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases)**:
 
 | Sistema | Archivo | Primera vez que lo abres |
 |---|---|---|
 | macOS (Apple Silicon) | `Island-Creative-Studio-mac-arm64.zip` | Descomprime y muévelo a Aplicaciones. Si macOS lo bloquea: **Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente** |
-| Windows 10/11 (x64) | `Island Creative Studio Setup.exe` | Si aparece SmartScreen: **Más información** → **Ejecutar de todas formas** |
+| Windows 10/11 (x64) | `Island.Creative.Studio.Setup.0.1.0.exe` | Si aparece SmartScreen: **Más información** → **Ejecutar de todas formas** |
 
 ¿Prefieres compilarlo tú? Sigue [RECUPERACION.md](RECUPERACION.md).
 
