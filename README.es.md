@@ -86,12 +86,17 @@ MP4 a 1080×1920 para Reels, TikTok y Shorts, ordenado por cliente y proyecto.
 
 ## ⬇️ Descarga
 
+<p align="center">
+  <a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip"><img alt="Descargar para macOS" src="https://img.shields.io/badge/Descargar%20para-macOS%20(Apple%20Silicon)-00D9FF?style=for-the-badge"></a>
+  <a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe"><img alt="Descargar para Windows" src="https://img.shields.io/badge/Descargar%20para-Windows%2010%2F11-873DFF?style=for-the-badge"></a>
+</p>
+
 Island Creative Studio es **gratis**. Descarga los instaladores más recientes en la **[página de Releases](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases)**:
 
 | Sistema | Archivo | Primera vez que lo abres |
 |---|---|---|
-| macOS (Apple Silicon) | `Island-Creative-Studio-mac-arm64.zip` | Descomprime y muévelo a Aplicaciones. Si macOS lo bloquea: **Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente** |
-| Windows 10/11 (x64) | `Island.Creative.Studio.Setup.0.1.0.exe` | Si aparece SmartScreen: **Más información** → **Ejecutar de todas formas** |
+| macOS (Apple Silicon) | [Island-Creative-Studio-mac-arm64.zip](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip) | Descomprime y muévelo a Aplicaciones. Si macOS lo bloquea: **Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente** |
+| Windows 10/11 (x64) | [Island.Creative.Studio.Setup.0.1.0.exe](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe) | Si aparece SmartScreen: **Más información** → **Ejecutar de todas formas** |
 
 ¿Prefieres compilarlo tú? Sigue [RECUPERACION.md](RECUPERACION.md).
 

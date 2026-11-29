@@ -86,12 +86,17 @@ Connect your channel, then upload now or schedule the release, with title, descr
 
 ## ⬇️ Download
 
+<p align="center">
+  <a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip"><img alt="Download for macOS" src="https://img.shields.io/badge/Download%20for-macOS%20(Apple%20Silicon)-00D9FF?style=for-the-badge"></a>
+  <a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download%20for-Windows%2010%2F11-873DFF?style=for-the-badge"></a>
+</p>
+
 Island Creative Studio is **free**. Get the latest installers from the **[Releases page](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases)**:
 
 | System | File | First launch |
 |---|---|---|
-| macOS (Apple Silicon) | `Island-Creative-Studio-mac-arm64.zip` | Unzip and move to Applications. If macOS blocks it: **System Settings → Privacy & Security → Open Anyway** |
-| Windows 10/11 (x64) | `Island.Creative.Studio.Setup.0.1.0.exe` | If SmartScreen appears: **More info** → **Run anyway** |
+| macOS (Apple Silicon) | [Island-Creative-Studio-mac-arm64.zip](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip) | Unzip and move to Applications. If macOS blocks it: **System Settings → Privacy & Security → Open Anyway** |
+| Windows 10/11 (x64) | [Island.Creative.Studio.Setup.0.1.0.exe](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe) | If SmartScreen appears: **More info** → **Run anyway** |
 
 Prefer to build it yourself? See [RECUPERACION.md](RECUPERACION.md).
 
