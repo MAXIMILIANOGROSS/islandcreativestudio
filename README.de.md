@@ -22,6 +22,19 @@
 
 <div align="center"><img src="assets/video.webp" alt="ISLAND CREATIVE STUDIO" width="100%"></div>
 
+<!-- crew:inicio -->
+
+## 🐐 Die Crew
+
+<p align="center"><i>Die Ziegen von Island Crew hinter der Bar</i></p>
+
+<table>
+<tr><td width="33%" align="center"><img src="assets/crew/cabra-curriculums.jpg" alt="Lebensläufe prüfen" width="100%"><br><sub><b>Lebensläufe prüfen</b></sub></td><td width="33%" align="center"><img src="assets/crew/cabra-presenta.jpg" alt="Island Crew stellt sich vor" width="100%"><br><sub><b>Island Crew stellt sich vor</b></sub></td><td width="33%" align="center"><img src="assets/crew/cabra-encargada.jpg" alt="Die Chefin des Lokals" width="100%"><br><sub><b>Die Chefin des Lokals</b></sub></td></tr>
+</table>
+
+<!-- crew:fin -->
+
+
 
 ## 🔗 Links
 
