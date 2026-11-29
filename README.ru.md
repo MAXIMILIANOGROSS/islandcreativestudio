@@ -4,6 +4,8 @@
 
 <img src="assets/ui/hero-ru.svg" alt="ISLAND CREATIVE STUDIO" width="100%">
 
+<img src="assets/video.webp" alt="ISLAND CREATIVE STUDIO" width="100%">
+
 <h3>Настольная студия, которая превращает твои фото и видео в готовые вертикальные Reels, управляя Adobe After Effects за тебя.</h3>
 
 <img src="assets/ui/pulse.svg" alt="" width="100%">

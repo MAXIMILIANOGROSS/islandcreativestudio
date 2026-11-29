@@ -4,6 +4,8 @@
 
 <img src="assets/ui/hero-zh.svg" alt="ISLAND CREATIVE STUDIO" width="100%">
 
+<img src="assets/video.webp" alt="ISLAND CREATIVE STUDIO" width="100%">
+
 <h3>一款桌面视频工作室：自动操控 Adobe After Effects，把你的照片和视频变成完整的竖屏短视频。</h3>
 
 <img src="assets/ui/pulse.svg" alt="" width="100%">

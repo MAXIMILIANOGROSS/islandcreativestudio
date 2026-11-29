@@ -4,6 +4,8 @@
 
 <img src="assets/ui/hero-pl.svg" alt="ISLAND CREATIVE STUDIO" width="100%">
 
+<img src="assets/video.webp" alt="ISLAND CREATIVE STUDIO" width="100%">
+
 <h3>Studio na komputer, które zamienia twoje zdjęcia i nagrania w gotowe pionowe Reels, sterując za ciebie Adobe After Effects.</h3>
 
 <img src="assets/ui/pulse.svg" alt="" width="100%">
