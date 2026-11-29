@@ -119,4 +119,22 @@ F_ES=[('reel','REELS AUTOMÁTICOS',['Gancho, ritmo, plano principal y','cierre c
 ('out','RENDER Y EXPORTACIÓN',['MP4 1080×1920 para Reels, TikTok','y Shorts, ordenado por cliente','y proyecto.'],VI)]
 for i,a in enumerate(F_EN): card(f'feature-en-{i+1}.svg',*a)
 for i,a in enumerate(F_ES): card(f'feature-es-{i+1}.svg',*a)
+
+# --- de, pt, zh, pl, ru (readme_tr.py) ---
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from readme_tr import UI_TR, TITLES_TR
+_COLS=[CY,VI,SU,CY,VI,CO]
+for _k,_u in UI_TR.items():
+    for _i,_lab in enumerate(_u['nav']):
+        _wd=40+len(_lab)*(22 if _k=='zh' else 13); _col=_COLS[_i]
+        w(f'nav-{_k}-{_i+1}.svg',f'''<svg xmlns="http://www.w3.org/2000/svg" width="{_wd}" height="44" viewBox="0 0 {_wd} 44">{DEFS}
+<rect x="1.5" y="1.5" width="{_wd-3}" height="41" rx="8" fill="url(#bg)" stroke="{_col}" stroke-width="2"/>
+<rect x="1.5" y="1.5" width="{_wd-3}" height="41" rx="8" fill="url(#px)"/>
+<rect x="8" y="35" width="{_wd-16}" height="2" fill="{_col}" opacity=".6"><animate attributeName="opacity" values=".2;.9;.2" dur="2.4s" repeatCount="indefinite"/></rect>
+<text x="{_wd/2}" y="27" text-anchor="middle" {FONT} font-size="15" font-weight="700" fill="{INK}" letter-spacing="2">{e(_lab)}</text></svg>''')
+    for _i,(_t,_s) in enumerate(zip(TITLES_TR[_k],_u['sec'])): section(f'section-{_k}-{_i+1}.svg',f'0{_i+1}',_t.upper(),_s)
+    ticker(f'ticker-{_k}.svg',_u['ticker'])
+    pipeline(f'pipeline-{_k}.svg',*_u['pipe'])
+    stats(f'stats-{_k}.svg',[(b,sm,c) for (b,sm),c in zip(_u['stats'],[SU,CY,VI,CO])])
+    for _i,((_t,_l),_f) in enumerate(zip(_u['feat'],F_EN)): card(f'feature-{_k}-{_i+1}.svg',_f[0],_t,_l,_f[3])
 print(len(os.listdir(OUT)),'svgs')

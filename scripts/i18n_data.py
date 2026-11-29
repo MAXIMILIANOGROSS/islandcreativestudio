@@ -14,7 +14,7 @@ COMMON = {
 
 R = {}
 
-R["islandcreativestudio"] = dict(title=["ISLAND CREATIVE", "STUDIO"], files={"en": "README.md", "es": "README.es.md"}, ui="assets/ui", anim="assets/video.webp",
+R["islandcreativestudio"] = dict(title=["ISLAND CREATIVE", "STUDIO"], files={"en": "README.md", "es": "README.es.md", "de": "README.de.md", "pt": "README.pt.md", "zh": "README.zh.md", "pl": "README.pl.md", "ru": "README.ru.md"}, ui="assets/ui", anim="assets/video.webp",
  imgs=["assets/banner/island-creative-studio-banner.jpg", "assets/banner/island-creative-studio-square.jpg", "assets/banner/video-production-line.jpg"],
  banner_re=r'<img src="assets/banner/island-creative-studio-banner\.jpg"[^>]*>',
  links=[("⬇️ Releases", "https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases")],

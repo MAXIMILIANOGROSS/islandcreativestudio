@@ -116,8 +116,23 @@ def build(k):
     H(8); a(d['lic']+f'\n\n<sub>{d["legal"]}</sub>\n')
     a(f'\n<img src="assets/ui/pulse.svg" alt="" width="100%">\n\n<div align="center">\n\n<img src="assets/branding/island-creative-studio-logo.png" alt="Island Creative Studio" width="200">\n\n{d["contact"]}<br>\n<b>{d["made"]}</b>\n\n</div>\n')
     return ''.join(o)
-import os
+import os, re, sys
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
+sys.path.insert(0, 'scripts')
+from readme_tr import TR, TITLES_TR, GAL_TR, MER_TR
+def slug(t): return '#'+re.sub(r'[^\w\- ]','',t.lower()).replace(' ','-')
+_IC=['🎬','✨','📸','⚡','📥','🧩','🔧','💾','📜']
+_shots=['app-es-inicio','app-en-inicio','app-en-archivos','app-en-vista-previa','app-en-publicar']
+for k,d in TR.items():
+    L[k]={**L['en'],**d,'other':'README.md','otherlabel':'English'}
+    TITLES[k]=TITLES_TR[k]
+    L[k]['nav']=[(f'{k}-{n+1}',slug(f'{_IC[j]} {TITLES[k][j]}')) for n,j in enumerate([1,3,4,5,6,8])]
+    c=[_cell(f,t) for f,t in zip(_shots,GAL_TR[k])]
+    GAL[k]='<table>\n<tr>'+c[0]+c[1]+'</tr>\n<tr>'+c[2]+c[3]+'</tr>\n<tr>'+c[4]+'<td width="50%"></td></tr>\n</table>\n'
 open('README.md','w').write(build('en'))
 s=build('es').replace('U([👤 User])','U([👤 Usuario])').replace('Reel recipe<br>+ text engine','Receta del reel<br>+ motor de texto').replace('Automation engine<br>allowlisted operations','Motor de automatización<br>operaciones permitidas').replace('local bridge 127.0.0.1','puente local 127.0.0.1').replace('Panel in<br>After Effects','Panel en<br>After Effects').replace('Composition<br>layers · FX · titles','Composición<br>capas · FX · títulos').replace('Frame QA','Control de fotogramas')
 open('README.es.md','w').write(s)
+for k in TR:
+    s=build(k)
+    for a,b2 in MER_TR[k].items(): s=s.replace(a,b2)
+    open(f'README.{k}.md','w').write(s)
