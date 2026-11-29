@@ -135,7 +135,7 @@ Reconstruir desde cero: `scripts/fetch-ae-motion` → `npm ci` → `npm start` �
 <img src="assets/ui/section-es-8.svg" alt="Licencia" width="100%">
 
 ## 📜 Licencia
-Descarga y uso gratis, también para proyectos comerciales. Los vídeos que crees son 100 % tuyos, sin marca de agua. © 2026 Maximiliano Olmos Sánchez para Island Crew Marketing. Consulta [LICENSE](LICENSE).
+Descarga y uso gratis, también para proyectos comerciales. Los vídeos que crees son 100 % tuyos, sin marca de agua. © 2026 [Maximiliano Olmos Sánchez](https://www.linkedin.com/in/maximiliano-olmos-sanchez/) para Island Crew Marketing. Consulta [LICENSE](LICENSE).
 
 <sub>Adobe y After Effects son marcas comerciales o marcas registradas de Adobe en Estados Unidos y/o en otros países. Island Creative Studio es un producto independiente y no está afiliado, patrocinado ni respaldado por Adobe. macOS y Windows son marcas de sus respectivos propietarios.</sub>
 
@@ -145,7 +145,7 @@ Descarga y uso gratis, también para proyectos comerciales. Los vídeos que cree
 
 <img src="assets/branding/island-creative-studio-logo.png" alt="Island Creative Studio" width="200">
 
-Contacto · colaboraciones · prensa: **hola@islandcrew.es**<br>
+Creado por **[Maximiliano Olmos Sánchez](https://www.linkedin.com/in/maximiliano-olmos-sanchez/)**<br>Contacto · colaboraciones · prensa: **hola@islandcrew.es**<br>
 <b>Hecho en Canarias 🌴</b>
 
 </div>
