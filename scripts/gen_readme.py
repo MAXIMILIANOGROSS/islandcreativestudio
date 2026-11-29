@@ -1,6 +1,6 @@
-M='https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip'
-W='https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe'
-R='https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases'
+M='https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip'
+W='https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe'
+R='https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases'
 def b(label,msg,col,logo=None):
     import urllib.parse as u
     s=f'https://img.shields.io/badge/{u.quote(label,safe="")}-{u.quote(msg,safe="")}-{col}?style=for-the-badge&labelColor=07132D'

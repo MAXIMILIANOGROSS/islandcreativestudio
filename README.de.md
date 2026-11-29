@@ -41,7 +41,7 @@
 
 ## 🔗 Links
 
-- [⬇️ Releases](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases)
+- [⬇️ Releases](https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases)
 
 
 > Diese Seite ist eine Zusammenfassung auf Deutsch. Vollständige Dokumentation: [🇬🇧 English](README.md) · [🇪🇸 Español](README.es.md)

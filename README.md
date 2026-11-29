@@ -11,7 +11,7 @@ A desktop video production studio that turns your photos and footage into finish
 
 <sub><i>No timeline wrangling. No scripts. No terminal. One window.</i></sub>
 <br><br>
-<a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip"><img src="https://img.shields.io/badge/Download%20for%20macOS-Apple%20Silicon-00D9FF?style=for-the-badge&labelColor=07132D&logo=apple&logoColor=white" alt="Download for macOS"></a>&nbsp;<a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows-10%20%2F%2011-873DFF?style=for-the-badge&labelColor=07132D" alt="Download for Windows"></a>
+<a href="https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip"><img src="https://img.shields.io/badge/Download%20for%20macOS-Apple%20Silicon-00D9FF?style=for-the-badge&labelColor=07132D&logo=apple&logoColor=white" alt="Download for macOS"></a>&nbsp;<a href="https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows-10%20%2F%2011-873DFF?style=for-the-badge&labelColor=07132D" alt="Download for Windows"></a>
 <br><br>
 <img src="assets/ui/ticker-en.svg" alt="status" width="100%">
 <img src="assets/ui/pulse.svg" alt="" width="100%">
@@ -72,14 +72,14 @@ Island Creative Studio is built for people who make short promotional videos —
 <img src="assets/ui/section-en-5.svg" alt="Download" width="100%">
 
 ## 📥 Download
-<p align="center"><a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip"><img src="https://img.shields.io/badge/Download%20for%20macOS-Apple%20Silicon-00D9FF?style=for-the-badge&labelColor=07132D&logo=apple&logoColor=white"></a>&nbsp;<a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows-10%20%2F%2011-873DFF?style=for-the-badge&labelColor=07132D"></a></p>
+<p align="center"><a href="https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip"><img src="https://img.shields.io/badge/Download%20for%20macOS-Apple%20Silicon-00D9FF?style=for-the-badge&labelColor=07132D&logo=apple&logoColor=white"></a>&nbsp;<a href="https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows-10%20%2F%2011-873DFF?style=for-the-badge&labelColor=07132D"></a></p>
 
 | System | File | First launch |
 |---|---|---|
-| 🍎 macOS (Apple Silicon) | [Island-Creative-Studio-mac-arm64.zip](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip) | Unzip and move to Applications. If macOS blocks it: **System Settings → Privacy & Security → Open Anyway** |
-| 🪟 Windows 10/11 (x64) | [Island.Creative.Studio.Setup.0.1.0.exe](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe) | If SmartScreen appears: **More info → Run anyway** |
+| 🍎 macOS (Apple Silicon) | [Island-Creative-Studio-mac-arm64.zip](https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip) | Unzip and move to Applications. If macOS blocks it: **System Settings → Privacy & Security → Open Anyway** |
+| 🪟 Windows 10/11 (x64) | [Island.Creative.Studio.Setup.0.1.0.exe](https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe) | If SmartScreen appears: **More info → Run anyway** |
 
-**Requirements:** Adobe After Effects 2022 or later (installed and licensed separately) · macOS on Apple Silicon or Windows 10/11 · no AI subscription needed.<br>All versions: **[Releases](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases)**
+**Requirements:** Adobe After Effects 2022 or later (installed and licensed separately) · macOS on Apple Silicon or Windows 10/11 · no AI subscription needed.<br>All versions: **[Releases](https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases)**
 
 <img src="assets/ui/section-en-6.svg" alt="Architecture" width="100%">
 

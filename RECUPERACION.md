@@ -29,7 +29,7 @@ En `backup/` está la copia completa del proyecto (documentos internos y motor i
 ## 2. Descargar el código
 
 ```bash
-git clone https://github.com/MAXIMILIANOGROSS/islandcreativestudio.git
+git clone https://github.com/maximiliano-olmos-developer/islandcreativestudio.git
 cd islandcreativestudio
 ```
 

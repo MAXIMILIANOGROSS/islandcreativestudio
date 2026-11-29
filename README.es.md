@@ -11,7 +11,7 @@ Un estudio de producción de vídeo de escritorio que convierte tus fotos y víd
 
 <sub><i>Sin pelearte con la línea de tiempo. Sin scripts. Sin Terminal. Una sola ventana.</i></sub>
 <br><br>
-<a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip"><img src="https://img.shields.io/badge/Descargar%20para%20macOS-Apple%20Silicon-00D9FF?style=for-the-badge&labelColor=07132D&logo=apple&logoColor=white" alt="Descargar para macOS"></a>&nbsp;<a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe"><img src="https://img.shields.io/badge/Descargar%20para%20Windows-10%20%2F%2011-873DFF?style=for-the-badge&labelColor=07132D" alt="Descargar para Windows"></a>
+<a href="https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip"><img src="https://img.shields.io/badge/Descargar%20para%20macOS-Apple%20Silicon-00D9FF?style=for-the-badge&labelColor=07132D&logo=apple&logoColor=white" alt="Descargar para macOS"></a>&nbsp;<a href="https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe"><img src="https://img.shields.io/badge/Descargar%20para%20Windows-10%20%2F%2011-873DFF?style=for-the-badge&labelColor=07132D" alt="Descargar para Windows"></a>
 <br><br>
 <img src="assets/ui/ticker-es.svg" alt="status" width="100%">
 <img src="assets/ui/pulse.svg" alt="" width="100%">
@@ -72,14 +72,14 @@ Island Creative Studio está pensado para quien hace vídeos promocionales corto
 <img src="assets/ui/section-es-5.svg" alt="Descarga" width="100%">
 
 ## 📥 Descarga
-<p align="center"><a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip"><img src="https://img.shields.io/badge/Descargar%20para%20macOS-Apple%20Silicon-00D9FF?style=for-the-badge&labelColor=07132D&logo=apple&logoColor=white"></a>&nbsp;<a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe"><img src="https://img.shields.io/badge/Descargar%20para%20Windows-10%20%2F%2011-873DFF?style=for-the-badge&labelColor=07132D"></a></p>
+<p align="center"><a href="https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip"><img src="https://img.shields.io/badge/Descargar%20para%20macOS-Apple%20Silicon-00D9FF?style=for-the-badge&labelColor=07132D&logo=apple&logoColor=white"></a>&nbsp;<a href="https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe"><img src="https://img.shields.io/badge/Descargar%20para%20Windows-10%20%2F%2011-873DFF?style=for-the-badge&labelColor=07132D"></a></p>
 
 | Sistema | Archivo | Primera vez |
 |---|---|---|
-| 🍎 macOS (Apple Silicon) | [Island-Creative-Studio-mac-arm64.zip](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip) | Descomprime y muévelo a Aplicaciones. Si macOS lo bloquea: **Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente** |
-| 🪟 Windows 10/11 (x64) | [Island.Creative.Studio.Setup.0.1.0.exe](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe) | Si aparece SmartScreen: **Más información → Ejecutar de todas formas** |
+| 🍎 macOS (Apple Silicon) | [Island-Creative-Studio-mac-arm64.zip](https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip) | Descomprime y muévelo a Aplicaciones. Si macOS lo bloquea: **Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente** |
+| 🪟 Windows 10/11 (x64) | [Island.Creative.Studio.Setup.0.1.0.exe](https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe) | Si aparece SmartScreen: **Más información → Ejecutar de todas formas** |
 
-**Requisitos:** Adobe After Effects 2022 o posterior (instalado y con licencia por tu cuenta) · macOS con Apple Silicon o Windows 10/11 · sin suscripción de IA.<br>Todas las versiones: **[Releases](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases)**
+**Requisitos:** Adobe After Effects 2022 o posterior (instalado y con licencia por tu cuenta) · macOS con Apple Silicon o Windows 10/11 · sin suscripción de IA.<br>Todas las versiones: **[Releases](https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases)**
 
 <img src="assets/ui/section-es-6.svg" alt="Arquitectura" width="100%">
 
