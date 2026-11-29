@@ -1,129 +1,151 @@
-<p align="center">
-  <img src="assets/banner/island-creative-studio-banner.jpg" alt="Island Creative Studio — De tus archivos al vídeo terminado" width="100%">
-</p>
+<div align="center">
+<p>🌐 <a href="README.md"><img src="https://img.shields.io/badge/English-161B22?style=flat-square&labelColor=07132D" alt="English"></a> <a href="README.es.md"><img src="https://img.shields.io/badge/Espa%C3%B1ol-00D9FF?style=flat-square&labelColor=07132D" alt="Español"></a></p>
+<img src="assets/banner/island-creative-studio-banner.jpg" alt="Island Creative Studio" width="100%">
+<a href="#-dentro-del-estudio"><img src="assets/ui/nav-funciones.svg" alt="FUNCIONES" height="44"></a> <a href="#-flujo"><img src="assets/ui/nav-flujo.svg" alt="FLUJO" height="44"></a> <a href="#-descarga"><img src="assets/ui/nav-descarga.svg" alt="DESCARGA" height="44"></a> <a href="#-arquitectura"><img src="assets/ui/nav-arquitectura.svg" alt="ARQUITECTURA" height="44"></a> <a href="#-tecnología"><img src="assets/ui/nav-tecnologia.svg" alt="TECNOLOGIA" height="44"></a> <a href="#-licencia"><img src="assets/ui/nav-licencia.svg" alt="LICENCIA" height="44"></a>
+<h3>De tus archivos al vídeo terminado. Más rápido.</h3>
 
-<h1 align="center">ISLAND CREATIVE STUDIO</h1>
+Un estudio de producción de vídeo de escritorio que convierte tus fotos y vídeos en Reels terminados, manejando Adobe After Effects por ti.
 
-<p align="center">
-  <b>De tus archivos al vídeo terminado, sin montar a mano.</b><br>
-  Un estudio de producción de vídeo de escritorio que convierte tus fotos y vídeos en Reels terminados,<br>
-  manejando Adobe After Effects por ti.
-</p>
+<sub><i>Sin pelearte con la línea de tiempo. Sin scripts. Sin Terminal. Una sola ventana.</i></sub>
+<br><br>
+<a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip"><img src="https://img.shields.io/badge/Descargar%20para%20macOS-Apple%20Silicon-00D9FF?style=for-the-badge&labelColor=07132D&logo=apple&logoColor=white" alt="Descargar para macOS"></a>&nbsp;<a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe"><img src="https://img.shields.io/badge/Descargar%20para%20Windows-10%20%2F%2011-873DFF?style=for-the-badge&labelColor=07132D" alt="Descargar para Windows"></a>
+<br><br>
+<img src="assets/ui/ticker-es.svg" alt="status" width="100%">
+<img src="assets/ui/pulse.svg" alt="" width="100%">
 
-<p align="center">
-  <img alt="Descarga gratis" src="https://img.shields.io/badge/descarga-gratis-FFB52E?style=for-the-badge">
-  <img alt="macOS" src="https://img.shields.io/badge/macOS-Apple%20Silicon-00D9FF?style=for-the-badge">
-  <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%2F%2011-873DFF?style=for-the-badge">
-  <img alt="Licencia" src="https://img.shields.io/badge/licencia-uso%20libre-FF6B47?style=for-the-badge">
-</p>
+</div>
 
-<p align="center">
-  <a href="#-qué-hace">Qué hace</a> ·
-  <a href="#-cómo-funciona">Cómo funciona</a> ·
-  <a href="#-dentro-del-estudio">Funciones</a> ·
-  <a href="#️-descarga">Descarga</a> ·
-  <a href="#-requisitos">Requisitos</a> ·
-  <a href="#-licencia">Licencia</a> ·
-  <a href="README.md">🇬🇧 English</a>
-</p>
-
----
+<img src="assets/ui/section-es-1.svg" alt="Qué hace" width="100%">
 
 ## 🎬 Qué hace
+Island Creative Studio está pensado para quien hace vídeos promocionales cortos: restaurantes, tiendas, creadores y agencias. Añades tus fotos, vídeos, logo y música, y la app monta el vídeo **dentro de tu propio After Effects**, lo renderiza y te entrega un vídeo vertical listo para Instagram, TikTok o YouTube Shorts.
 
-Island Creative Studio es una aplicación de escritorio para quien hace vídeos promocionales cortos: restaurantes, tiendas, creadores y agencias. Añades tus fotos, vídeos, logo y música, y la app monta el vídeo **dentro de tu propio After Effects**, lo renderiza y te entrega un vídeo vertical listo para Instagram, TikTok o YouTube Shorts.
+<img src="assets/ui/stats-es.svg" alt="stats" width="100%">
 
-Sin pelearte con la línea de tiempo, sin scripts y sin Terminal. Todo desde la app.
+<img src="assets/ui/section-es-2.svg" alt="Dentro del estudio" width="100%">
 
-## ⚡ Cómo funciona
+## ✨ Dentro del estudio
+<table>
+<tr><td width="50%"><img src="assets/ui/feature-es-1.svg" width="100%"></td><td width="50%"><img src="assets/ui/feature-es-2.svg" width="100%"></td></tr>
+<tr><td><img src="assets/ui/feature-es-3.svg" width="100%"></td><td><img src="assets/ui/feature-es-4.svg" width="100%"></td></tr>
+<tr><td><img src="assets/ui/feature-es-5.svg" width="100%"></td><td><img src="assets/ui/feature-es-6.svg" width="100%"></td></tr>
+</table>
+
+<img src="assets/ui/section-es-3.svg" alt="Flujo" width="100%">
+
+## ⚡ Flujo
+<img src="assets/ui/pipeline-es.svg" alt="pipeline" width="100%">
+
+1. **Conecta After Effects**: un clic para detectarlo, instalar el panel, activar permisos y hacer una prueba real.
+2. **Crea un proyecto** y añade tus archivos (arrastrando o con el selector). Los originales se copian y nunca se tocan.
+3. **Rellena lo básico**: negocio, gancho, llamada a la acción y duración. O deja que lo rellene la IA.
+4. **Genera el Reel**: montado, animado y renderizado en After Effects.
+5. **Publica**: súbelo a YouTube al momento o prográmalo.
+
+<img src="assets/ui/section-es-4.svg" alt="Descarga" width="100%">
+
+## 📥 Descarga
+<p align="center"><a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip"><img src="https://img.shields.io/badge/Descargar%20para%20macOS-Apple%20Silicon-00D9FF?style=for-the-badge&labelColor=07132D&logo=apple&logoColor=white"></a>&nbsp;<a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe"><img src="https://img.shields.io/badge/Descargar%20para%20Windows-10%20%2F%2011-873DFF?style=for-the-badge&labelColor=07132D"></a></p>
+
+| Sistema | Archivo | Primera vez |
+|---|---|---|
+| 🍎 macOS (Apple Silicon) | [Island-Creative-Studio-mac-arm64.zip](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip) | Descomprime y muévelo a Aplicaciones. Si macOS lo bloquea: **Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente** |
+| 🪟 Windows 10/11 (x64) | [Island.Creative.Studio.Setup.0.1.0.exe](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe) | Si aparece SmartScreen: **Más información → Ejecutar de todas formas** |
+
+**Requisitos:** Adobe After Effects 2022 o posterior (instalado y con licencia por tu cuenta) · macOS con Apple Silicon o Windows 10/11 · sin suscripción de IA.<br>Todas las versiones: **[Releases](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases)**
+
+<img src="assets/ui/section-es-5.svg" alt="Arquitectura" width="100%">
+
+## 🧩 Arquitectura
+La app nunca toca After Effects a ciegas: cada acción pasa por un motor con lista blanca de operaciones y se verifica leyéndola de vuelta en la composición y renderizando un fotograma.
 
 ```mermaid
 flowchart LR
-    A[📁 Tus fotos, vídeos,<br>logo y música] --> B[🧩 Island Creative Studio]
-    B --> C[🔌 Conectar After Effects<br>con un clic]
-    C --> D[🎞️ Montaje automático<br>del Reel]
-    D --> E[🚀 Render]
-    E --> F[📱 MP4 terminado<br>1080×1920]
-    F --> G[📤 YouTube<br>al momento o programado]
+    U([👤 Usuario]) --> UI[🖥️ Island Creative Studio<br>Electron app]
+    UI --> REC[🎞️ Receta del reel<br>+ motor de texto]
+    REC --> ENG[⚙️ Motor de automatización<br>operaciones permitidas]
+    ENG -->|puente local 127.0.0.1| PANEL[🧩 Panel en<br>After Effects]
+    PANEL --> COMP[🎬 Composición<br>capas · FX · títulos]
+    COMP --> RENDER[🚀 aerender]
+    RENDER --> MP4[📱 MP4 1080×1920]
+    MP4 --> QA{✅ Control de fotogramas}
+    QA --> YT[📤 YouTube]
 ```
+<details>
+<summary><b>🧩 Capas de la app</b></summary>
+<br>
 
-1. **Conecta After Effects**: la app encuentra tu instalación, prepara su panel y hace una prueba real.
-2. **Crea un proyecto** y añade tus archivos (arrastrando o con el selector). Tus originales se copian y nunca se modifican.
-3. **Rellena lo básico**: nombre del negocio, texto de gancho, llamada a la acción y duración.
-4. **Genera el Reel**: la app lo monta, lo anima y lo renderiza en After Effects.
-5. **Publica**: súbelo a YouTube al momento o prográmalo.
+Interfaz `renderer/` → IPC seguro `preload.cjs` → orquestador `main.cjs` → `engine-client.cjs` → motor de automatización incluido (JSON-RPC por stdio) → puente local `127.0.0.1` → panel dentro de After Effects → composición → `aerender` → MP4.
 
-## ✨ Dentro del estudio
+</details>
+<details>
+<summary><b>🎞️ Receta del Reel 9:16</b></summary>
+<br>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Receta determinista (`recipe-restaurant-9x16.cjs`): gancho ≈10 %, cuerpo rítmico ≈55 %, plano principal ≈18 %, eco de cierre ≈8 %, tarjeta final con marca ≈15 %. Una sola capa de color global, zonas seguras para la interfaz de Reels/TikTok y sin necesidad de IA.
 
-### 🎞️ Reels automáticos
-Añade tus archivos y recibe un montaje vertical terminado: gancho, ritmo, plano principal y cierre con tu marca, construido plano a plano en After Effects.
+</details>
+<details>
+<summary><b>🔠 Motor de texto</b></summary>
+<br>
 
-### 🔌 Conexión con After Effects en un clic
-La app encuentra tu instalación, prepara su panel y hace una prueba de conexión real. Sin scripts ni ajustes que buscar.
+`text-engine.cjs` + `text-qa.cjs`: caja real del texto, comprobación de zonas seguras y tiempo mínimo de lectura por título, verificado sobre fotogramas renderizados.
 
-### 🎨 Efectos y corrección de color
-Looks de producción, glow, grano de película, viñeta, desenfoque de movimiento y transiciones, activados y ajustados desde la app.
+</details>
+<details>
+<summary><b>🔒 Privacidad y seguridad</b></summary>
+<br>
 
-</td>
-<td width="50%" valign="top">
+Todo en local. Sin telemetría ni analítica. Los originales nunca se modifican. Los vídeos solo salen de tu ordenador cuando los publicas en tu propio canal.
 
-### 🔠 Tipografía en movimiento
-Títulos cinematográficos que se quedan centrados, dentro de las zonas seguras y en pantalla el tiempo justo para leerlos.
+</details>
 
-### 📤 Publicación en YouTube
-Conecta tu canal y sube el vídeo al momento o prográmalo, con título, descripción y miniatura.
+<img src="assets/ui/section-es-6.svg" alt="Tecnología" width="100%">
 
-### 🚀 Render y exportación
-MP4 a 1080×1920 para Reels, TikTok y Shorts, ordenado por cliente y proyecto.
-
-</td>
-</tr>
-</table>
-
-## ⬇️ Descarga
-
+## 🔧 Tecnología
 <p align="center">
-  <a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip"><img alt="Descargar para macOS" src="https://img.shields.io/badge/Descargar%20para-macOS%20(Apple%20Silicon)-00D9FF?style=for-the-badge"></a>
-  <a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe"><img alt="Descargar para Windows" src="https://img.shields.io/badge/Descargar%20para-Windows%2010%2F11-873DFF?style=for-the-badge"></a>
+<img src="https://img.shields.io/badge/Electron-45-47848F?style=for-the-badge&labelColor=07132D&logo=electron&logoColor=white" alt="Electron">
+<img src="https://img.shields.io/badge/Node.js-22%2B-339933?style=for-the-badge&labelColor=07132D&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/JavaScript-ES2023-F7DF1E?style=for-the-badge&labelColor=07132D&logo=javascript&logoColor=white" alt="JavaScript">
+<img src="https://img.shields.io/badge/ExtendScript-CEP%20panel-873DFF?style=for-the-badge&labelColor=07132D" alt="ExtendScript">
+<img src="https://img.shields.io/badge/electron--builder-installers-00D9FF?style=for-the-badge&labelColor=07132D" alt="electron--builder">
+<img src="https://img.shields.io/badge/FFmpeg-optional-FF6B47?style=for-the-badge&labelColor=07132D&logo=ffmpeg&logoColor=white" alt="FFmpeg">
+<img src="https://img.shields.io/badge/macOS-Apple%20Silicon-FFB52E?style=for-the-badge&labelColor=07132D&logo=apple&logoColor=white" alt="macOS">
+<img src="https://img.shields.io/badge/Windows-10%20%2F%2011-00D9FF?style=for-the-badge&labelColor=07132D" alt="Windows">
 </p>
 
-Island Creative Studio es **gratis**. Descarga los instaladores más recientes en la **[página de Releases](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases)**:
+<img src="assets/ui/section-es-7.svg" alt="Código y recuperación" width="100%">
 
-| Sistema | Archivo | Primera vez que lo abres |
-|---|---|---|
-| macOS (Apple Silicon) | [Island-Creative-Studio-mac-arm64.zip](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip) | Descomprime y muévelo a Aplicaciones. Si macOS lo bloquea: **Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente** |
-| Windows 10/11 (x64) | [Island.Creative.Studio.Setup.0.1.0.exe](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe) | Si aparece SmartScreen: **Más información** → **Ejecutar de todas formas** |
+## 💾 Código y recuperación
+```text
+islandcreativestudio/
+├── app/
+│   ├── electron/     proceso principal · puente AE · receta · texto · render
+│   ├── renderer/     interfaz
+│   ├── build/        iconos (.icns · .ico)
+│   └── package.json  dependencias + configuración de instaladores
+├── docs/             arquitectura y notas técnicas
+├── scripts/          descarga y compila el motor de automatización de After Effects
+├── backup/           copia completa cifrada (solo el propietario)
+└── RECUPERACION.md   reconstruir todo en un Mac o PC nuevo
+```
 
-¿Prefieres compilarlo tú? Sigue [RECUPERACION.md](RECUPERACION.md).
+Reconstruir desde cero: `scripts/fetch-ae-motion` → `npm ci` → `npm start` → `npm run package:mac` / `package:win`. Guía completa en **[RECUPERACION.md](RECUPERACION.md)**.
 
-## 🧰 Requisitos
+<img src="assets/ui/section-es-8.svg" alt="Licencia" width="100%">
 
-- **Adobe After Effects** (2022 o posterior), instalado y con licencia por tu cuenta.
-- macOS (Apple Silicon) o Windows 10/11.
-- No necesitas suscripción de IA. La IA es opcional: sin IA, con un modelo local gratuito o con tu propio proveedor.
-
-## 🔒 Privacidad
-
-Todo en local. Tus archivos y proyectos se quedan en tu ordenador. La app no tiene telemetría ni analítica. Los vídeos solo salen de tu ordenador cuando los publicas en tu propio canal de YouTube.
-
-## 🧑‍💻 Código fuente
-
-El código completo de la app está en [`app/`](app/). Para reconstruirlo desde cero en un Mac o PC nuevo, sigue [RECUPERACION.md](RECUPERACION.md).
-
-## 📬 Contacto
-
-Dudas, acceso anticipado o colaboraciones: **hola@islandcrew.es**
-
-## ⚖️ Licencia
-
-Descarga y uso gratis, para proyectos personales y comerciales. © 2026 Maximiliano Olmos Sánchez para Island Crew Marketing. Consulta [LICENSE](LICENSE).
+## 📜 Licencia
+Descarga y uso gratis, también para proyectos comerciales. Los vídeos que crees son 100 % tuyos, sin marca de agua. © 2026 Maximiliano Olmos Sánchez para Island Crew Marketing. Consulta [LICENSE](LICENSE).
 
 <sub>Adobe y After Effects son marcas comerciales o marcas registradas de Adobe en Estados Unidos y/o en otros países. Island Creative Studio es un producto independiente y no está afiliado, patrocinado ni respaldado por Adobe. macOS y Windows son marcas de sus respectivos propietarios.</sub>
 
-<p align="center"><img src="assets/branding/island-creative-studio-logo.png" alt="Logo de Island Creative Studio" width="220"></p>
+<img src="assets/ui/pulse.svg" alt="" width="100%">
 
-<p align="center"><b>Hecho en Canarias 🌴</b></p>
+<div align="center">
+
+<img src="assets/branding/island-creative-studio-logo.png" alt="Island Creative Studio" width="200">
+
+Contacto · colaboraciones · prensa: **hola@islandcrew.es**<br>
+<b>Hecho en Canarias 🌴</b>
+
+</div>
