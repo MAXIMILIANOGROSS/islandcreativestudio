@@ -15,3 +15,4 @@ PITCH = {'de': (['Profi-Videos für dein Geschäft, ohne schneiden zu können?',
  'ru': (['Хочешь профессиональные видео для бизнеса, не умея монтировать?', 'Часами сидишь в After Effects ради одного ролика?', 'Сделай это за минуты с Island Creative Studio.'],
         ['РОЛИКИ 9:16', 'AFTER EFFECTS', 'YOUTUBE', 'БЕСПЛАТНО']),
  'zh': (['不会剪辑，也想为生意做出专业视频？', '为了一条短视频在 After Effects 里耗上几个小时？', '用 Island Creative Studio，几分钟搞定。'], ['9:16 短视频', 'AFTER EFFECTS', 'YOUTUBE', '免费'])}
+THEME = 'cinema'
