@@ -4,8 +4,6 @@
 
 <img src="assets/ui/hero-pt.svg" alt="ISLAND CREATIVE STUDIO" width="100%">
 
-<img src="assets/video.webp" alt="ISLAND CREATIVE STUDIO" width="100%">
-
 <h3>Um estúdio de desktop que transforma as tuas fotos e vídeos em Reels verticais prontos, controlando o Adobe After Effects por ti.</h3>
 
 <img src="assets/ui/pulse.svg" alt="" width="100%">
@@ -20,6 +18,9 @@
 - Efeitos, looks de cor e tipografia animada
 - Publica ou agenda no YouTube
 - Download gratuito para macOS e Windows
+
+
+<div align="center"><img src="assets/video.webp" alt="ISLAND CREATIVE STUDIO" width="100%"></div>
 
 
 ## 🔗 Links

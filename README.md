@@ -1,8 +1,6 @@
 <div align="center">
 <p><a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-00D9FF?style=for-the-badge&labelColor=07132D" alt="English"></a> <a href="README.es.md"><img src="https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%B8%20Espa%C3%B1ol-161B22?style=for-the-badge&labelColor=07132D" alt="Español"></a> <a href="README.de.md"><img src="https://img.shields.io/badge/%F0%9F%87%A9%F0%9F%87%AA%20Deutsch-161B22?style=for-the-badge&labelColor=07132D" alt="Deutsch"></a> <a href="README.pt.md"><img src="https://img.shields.io/badge/%F0%9F%87%B5%F0%9F%87%B9%20Portugu%C3%AAs-161B22?style=for-the-badge&labelColor=07132D" alt="Português"></a> <a href="README.zh.md"><img src="https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3%20%E4%B8%AD%E6%96%87-161B22?style=for-the-badge&labelColor=07132D" alt="中文"></a> <a href="README.pl.md"><img src="https://img.shields.io/badge/%F0%9F%87%B5%F0%9F%87%B1%20Polski-161B22?style=for-the-badge&labelColor=07132D" alt="Polski"></a> <a href="README.ru.md"><img src="https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-161B22?style=for-the-badge&labelColor=07132D" alt="Русский"></a></p>
 <img src="assets/ui/hero-en.svg" alt="ISLAND CREATIVE STUDIO" width="100%">
-
-<img src="assets/video.webp" alt="ISLAND CREATIVE STUDIO" width="100%">
 <a href="#-inside-the-studio"><img src="assets/ui/nav-features.svg" alt="FEATURES" height="44"></a> <a href="#-workflow"><img src="assets/ui/nav-workflow.svg" alt="WORKFLOW" height="44"></a> <a href="#-download"><img src="assets/ui/nav-download.svg" alt="DOWNLOAD" height="44"></a> <a href="#-architecture"><img src="assets/ui/nav-architecture.svg" alt="ARCHITECTURE" height="44"></a> <a href="#-tech-stack"><img src="assets/ui/nav-stack.svg" alt="STACK" height="44"></a> <a href="#-license"><img src="assets/ui/nav-license.svg" alt="LICENSE" height="44"></a>
 <h3>From raw media to finished video. Faster.</h3>
 
@@ -52,6 +50,8 @@ Island Creative Studio is built for people who make short promotional videos —
 3. **Fill in the essentials** — business name, hook, call to action, duration. Or let AI fill them.
 4. **Generate the Reel** — assembled, animated and rendered in After Effects.
 5. **Publish** — upload to YouTube now or schedule it.
+
+<div align="center"><img src="assets/video.webp" alt="ISLAND CREATIVE STUDIO" width="100%"></div>
 
 <img src="assets/ui/section-en-5.svg" alt="Download" width="100%">
 

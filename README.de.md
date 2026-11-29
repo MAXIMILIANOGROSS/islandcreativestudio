@@ -4,8 +4,6 @@
 
 <img src="assets/ui/hero-de.svg" alt="ISLAND CREATIVE STUDIO" width="100%">
 
-<img src="assets/video.webp" alt="ISLAND CREATIVE STUDIO" width="100%">
-
 <h3>Ein Desktop-Studio, das deine Fotos und Clips in fertige vertikale Reels verwandelt und dafür Adobe After Effects steuert.</h3>
 
 <img src="assets/ui/pulse.svg" alt="" width="100%">
@@ -20,6 +18,9 @@
 - Effekte, Farblooks und animierte Typografie
 - Auf YouTube veröffentlichen oder planen
 - Kostenloser Download für macOS und Windows
+
+
+<div align="center"><img src="assets/video.webp" alt="ISLAND CREATIVE STUDIO" width="100%"></div>
 
 
 ## 🔗 Links
