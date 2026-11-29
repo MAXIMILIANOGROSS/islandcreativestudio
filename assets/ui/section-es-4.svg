@@ -6,8 +6,8 @@
 </defs>
 <rect width="1000" height="96" rx="12" fill="url(#bg)"/><rect width="1000" height="96" rx="12" fill="url(#px)"/>
 <text x="28" y="62" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="44" font-weight="800" fill="url(#g)" filter="url(#glow)">04</text>
-<text x="112" y="46" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="800" fill="#E8F1FF" letter-spacing="3">DESCARGA</text>
-<text x="112" y="72" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#00D9FF" opacity=".85">// gratis para macOS y Windows</text>
+<text x="112" y="46" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="800" fill="#E8F1FF" letter-spacing="3">FLUJO</text>
+<text x="112" y="72" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#00D9FF" opacity=".85">// de tu carpeta a tu público</text>
 <rect x="112" y="84" width="860" height="2" fill="url(#g)" opacity=".7"/>
 <rect x="112" y="82" width="40" height="6" rx="3" fill="#FFB52E" filter="url(#glow)"><animate attributeName="x" values="112;932;112" dur="6s" repeatCount="indefinite"/></rect>
 <circle cx="965" cy="30" r="5" fill="#2BFF88"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/></circle>

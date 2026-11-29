@@ -31,7 +31,16 @@ Island Creative Studio está pensado para quien hace vídeos promocionales corto
 <tr><td><img src="assets/ui/feature-es-5.svg" width="100%"></td><td><img src="assets/ui/feature-es-6.svg" width="100%"></td></tr>
 </table>
 
-<img src="assets/ui/section-es-3.svg" alt="Flujo" width="100%">
+<img src="assets/ui/section-es-3.svg" alt="Capturas" width="100%">
+
+## 📸 Capturas
+<table>
+<tr><td width="50%"><img src="assets/screenshots/app-es-inicio.jpg" alt="Inicio en español: banner y puente con After Effects"><br><sub><b>Inicio en español: banner y puente con After Effects</b></sub></td><td width="50%"><img src="assets/screenshots/app-en-inicio.jpg" alt="La misma pantalla en inglés (selector ES | EN)"><br><sub><b>La misma pantalla en inglés (selector ES | EN)</b></sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/app-en-archivos.jpg" alt="Añadir archivos: fotos, vídeos, logo y música; datos del reel con IA"><br><sub><b>Añadir archivos: fotos, vídeos, logo y música; datos del reel con IA</b></sub></td><td width="50%"><img src="assets/screenshots/app-en-vista-previa.jpg" alt="Vista previa del reel renderizado y publicación en YouTube"><br><sub><b>Vista previa del reel renderizado y publicación en YouTube</b></sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/app-en-publicar.jpg" alt="Datos de subida: descripción, etiquetas, privacidad y miniatura"><br><sub><b>Datos de subida: descripción, etiquetas, privacidad y miniatura</b></sub></td><td width="50%"></td></tr>
+</table>
+
+<img src="assets/ui/section-es-4.svg" alt="Flujo" width="100%">
 
 ## ⚡ Flujo
 <img src="assets/ui/pipeline-es.svg" alt="pipeline" width="100%">
@@ -42,7 +51,7 @@ Island Creative Studio está pensado para quien hace vídeos promocionales corto
 4. **Genera el Reel**: montado, animado y renderizado en After Effects.
 5. **Publica**: súbelo a YouTube al momento o prográmalo.
 
-<img src="assets/ui/section-es-4.svg" alt="Descarga" width="100%">
+<img src="assets/ui/section-es-5.svg" alt="Descarga" width="100%">
 
 ## 📥 Descarga
 <p align="center"><a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip"><img src="https://img.shields.io/badge/Descargar%20para%20macOS-Apple%20Silicon-00D9FF?style=for-the-badge&labelColor=07132D&logo=apple&logoColor=white"></a>&nbsp;<a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe"><img src="https://img.shields.io/badge/Descargar%20para%20Windows-10%20%2F%2011-873DFF?style=for-the-badge&labelColor=07132D"></a></p>
@@ -54,7 +63,7 @@ Island Creative Studio está pensado para quien hace vídeos promocionales corto
 
 **Requisitos:** Adobe After Effects 2022 o posterior (instalado y con licencia por tu cuenta) · macOS con Apple Silicon o Windows 10/11 · sin suscripción de IA.<br>Todas las versiones: **[Releases](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases)**
 
-<img src="assets/ui/section-es-5.svg" alt="Arquitectura" width="100%">
+<img src="assets/ui/section-es-6.svg" alt="Arquitectura" width="100%">
 
 ## 🧩 Arquitectura
 La app nunca toca After Effects a ciegas: cada acción pasa por un motor con lista blanca de operaciones y se verifica leyéndola de vuelta en la composición y renderizando un fotograma.
@@ -100,7 +109,7 @@ Todo en local. Sin telemetría ni analítica. Los originales nunca se modifican.
 
 </details>
 
-<img src="assets/ui/section-es-6.svg" alt="Tecnología" width="100%">
+<img src="assets/ui/section-es-7.svg" alt="Tecnología" width="100%">
 
 ## 🔧 Tecnología
 <p align="center">
@@ -114,7 +123,7 @@ Todo en local. Sin telemetría ni analítica. Los originales nunca se modifican.
 <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-00D9FF?style=for-the-badge&labelColor=07132D" alt="Windows">
 </p>
 
-<img src="assets/ui/section-es-7.svg" alt="Código y recuperación" width="100%">
+<img src="assets/ui/section-es-8.svg" alt="Código y recuperación" width="100%">
 
 ## 💾 Código y recuperación
 ```text
@@ -132,7 +141,7 @@ islandcreativestudio/
 
 Reconstruir desde cero: `scripts/fetch-ae-motion` → `npm ci` → `npm start` → `npm run package:mac` / `package:win`. Guía completa en **[RECUPERACION.md](RECUPERACION.md)**.
 
-<img src="assets/ui/section-es-8.svg" alt="Licencia" width="100%">
+<img src="assets/ui/section-es-9.svg" alt="Licencia" width="100%">
 
 ## 📜 Licencia
 Descarga y uso gratis, también para proyectos comerciales. Los vídeos que crees son 100 % tuyos, sin marca de agua. © 2026 [Maximiliano Olmos Sánchez](https://www.linkedin.com/in/maximiliano-olmos-sanchez/) para Island Crew Marketing. Consulta [LICENSE](LICENSE).

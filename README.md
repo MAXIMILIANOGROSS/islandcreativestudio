@@ -31,7 +31,16 @@ Island Creative Studio is built for people who make short promotional videos —
 <tr><td><img src="assets/ui/feature-en-5.svg" width="100%"></td><td><img src="assets/ui/feature-en-6.svg" width="100%"></td></tr>
 </table>
 
-<img src="assets/ui/section-en-3.svg" alt="Workflow" width="100%">
+<img src="assets/ui/section-en-3.svg" alt="Screenshots" width="100%">
+
+## 📸 Screenshots
+<table>
+<tr><td width="50%"><img src="assets/screenshots/app-es-inicio.jpg" alt="Home in Spanish: banner and After Effects bridge"><br><sub><b>Home in Spanish: banner and After Effects bridge</b></sub></td><td width="50%"><img src="assets/screenshots/app-en-inicio.jpg" alt="The same screen in English (ES | EN switch)"><br><sub><b>The same screen in English (ES | EN switch)</b></sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/app-en-archivos.jpg" alt="Add media: photos, videos, logo and music; reel details with AI"><br><sub><b>Add media: photos, videos, logo and music; reel details with AI</b></sub></td><td width="50%"><img src="assets/screenshots/app-en-vista-previa.jpg" alt="Preview the rendered reel and publish to YouTube"><br><sub><b>Preview the rendered reel and publish to YouTube</b></sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/app-en-publicar.jpg" alt="Upload settings: description, tags, privacy, thumbnail"><br><sub><b>Upload settings: description, tags, privacy, thumbnail</b></sub></td><td width="50%"></td></tr>
+</table>
+
+<img src="assets/ui/section-en-4.svg" alt="Workflow" width="100%">
 
 ## ⚡ Workflow
 <img src="assets/ui/pipeline-en.svg" alt="pipeline" width="100%">
@@ -42,7 +51,7 @@ Island Creative Studio is built for people who make short promotional videos —
 4. **Generate the Reel** — assembled, animated and rendered in After Effects.
 5. **Publish** — upload to YouTube now or schedule it.
 
-<img src="assets/ui/section-en-4.svg" alt="Download" width="100%">
+<img src="assets/ui/section-en-5.svg" alt="Download" width="100%">
 
 ## 📥 Download
 <p align="center"><a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island-Creative-Studio-mac-arm64.zip"><img src="https://img.shields.io/badge/Download%20for%20macOS-Apple%20Silicon-00D9FF?style=for-the-badge&labelColor=07132D&logo=apple&logoColor=white"></a>&nbsp;<a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/download/v0.1.0/Island.Creative.Studio.Setup.0.1.0.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows-10%20%2F%2011-873DFF?style=for-the-badge&labelColor=07132D"></a></p>
@@ -54,7 +63,7 @@ Island Creative Studio is built for people who make short promotional videos —
 
 **Requirements:** Adobe After Effects 2022 or later (installed and licensed separately) · macOS on Apple Silicon or Windows 10/11 · no AI subscription needed.<br>All versions: **[Releases](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases)**
 
-<img src="assets/ui/section-en-5.svg" alt="Architecture" width="100%">
+<img src="assets/ui/section-en-6.svg" alt="Architecture" width="100%">
 
 ## 🧩 Architecture
 The app never touches After Effects blindly: every action goes through an allowlisted engine and is verified by reading it back from the composition and rendering a frame.
@@ -100,7 +109,7 @@ Local-first. No telemetry, no analytics. Originals are never modified. Media onl
 
 </details>
 
-<img src="assets/ui/section-en-6.svg" alt="Tech stack" width="100%">
+<img src="assets/ui/section-en-7.svg" alt="Tech stack" width="100%">
 
 ## 🔧 Tech stack
 <p align="center">
@@ -114,7 +123,7 @@ Local-first. No telemetry, no analytics. Originals are never modified. Media onl
 <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-00D9FF?style=for-the-badge&labelColor=07132D" alt="Windows">
 </p>
 
-<img src="assets/ui/section-en-7.svg" alt="Source & recovery" width="100%">
+<img src="assets/ui/section-en-8.svg" alt="Source & recovery" width="100%">
 
 ## 💾 Source & recovery
 ```text
@@ -132,7 +141,7 @@ islandcreativestudio/
 
 Rebuild from scratch: `scripts/fetch-ae-motion` → `npm ci` → `npm start` → `npm run package:mac` / `package:win`. Full guide in **[RECUPERACION.md](RECUPERACION.md)** (Spanish).
 
-<img src="assets/ui/section-en-8.svg" alt="License" width="100%">
+<img src="assets/ui/section-en-9.svg" alt="License" width="100%">
 
 ## 📜 License
 Free to download and use, for personal and commercial projects. Videos you create are 100 % yours — no watermark. © 2026 [Maximiliano Olmos Sánchez](https://www.linkedin.com/in/maximiliano-olmos-sanchez/) para Island Crew Marketing. See [LICENSE](LICENSE).
